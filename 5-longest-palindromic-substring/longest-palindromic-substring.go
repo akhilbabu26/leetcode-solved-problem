@@ -18,8 +18,8 @@ func longestPalindrome(s string) string {
 	}
 
 	for i := 0; i < len(s); i++ {
-		expand(i, i)   // Odd-length palindromes (e.g., "aba")
-		expand(i, i+1) // Even-length palindromes (e.g., "abba")
+		expand(i, i)
+		expand(i, i+1) 
 	}
 
 	return s[start : start+maxLen]
